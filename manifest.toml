@@ -7,7 +7,7 @@ name = "Moodle"
 description.en = "Online learning platform"
 description.fr = "Plateforme d'apprentissage en ligne"
 
-version = "5.3.0~ynh1"
+version = "5.3.2~ynh1"
 
 maintainers = []
 
@@ -57,8 +57,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/moodle/moodle/archive/refs/tags/v5.3.0.tar.gz"
-    sha256 = "9bfd260e0c42b45c35cdcec89df6c4c04a4c6435b08e0e65fa21f98e3b685752"
+    url = "https://github.com/moodle/moodle/archive/refs/tags/v5.3.2.tar.gz"
+    sha256 = "7f190ca36e2ebbc59755ce00eb2e8afba7235d097ecf7a9274930fc8f726a460"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
